@@ -33,7 +33,7 @@ Este projeto não é apenas visual; ele utiliza padrões modernos de engenharia 
 
 ## 🛠️ Tecnologias Utilizadas
 
-- **Framework:** [Next.js 15](https://nextjs.org/)
+- **Framework:** [Next.js 16](https://nextjs.org/)
 - **Biblioteca UI:** [React 19](https://react.dev/)
 - **Estilização:** [Tailwind CSS 4](https://tailwindcss.com/)
 - **Animações:** [GSAP](https://greensock.com/gsap/) & [@gsap/react](https://greensock.com/react/)
