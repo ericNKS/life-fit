@@ -1,36 +1,72 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🏋️‍♂️ Gym Landing Page - Life Fit
 
-## Getting Started
+![Next.js](https://img.shields.io/badge/Next.js-15-black?style=for-the-badge&logo=next.js)
+![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4.0-38B2AC?style=for-the-badge&logo=tailwind-css)
+![GSAP](https://img.shields.io/badge/GSAP-3.14-green?style=for-the-badge&logo=greensock)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript)
 
-First, run the development server:
+Esta é uma landing page de alto desempenho para uma academia moderna, desenvolvida com o que há de mais recente no ecossistema web. O projeto foi construído com foco em **estética visual impactante**, **animações fluidas** e **performance otimizada**.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🚀 Destaques Técnicos
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Este projeto não é apenas visual; ele utiliza padrões modernos de engenharia de software para garantir escalabilidade e uma excelente experiência de desenvolvedor (DX).
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### ⚡ Performance & Core Web Vitals
+- **Next.js 15 (App Router):** Utilização de Server Components para reduzir o bundle size enviado ao cliente.
+- **Otimização de Imagens:** Uso do componente `next/image` com estratégias de `priority` para LCP e carregamento responsivo via `sizes`.
+- **GSAP MatchMedia:** As animações são otimizadas para diferentes tamanhos de tela e, crucialmente, respeitam as configurações de **"prefers-reduced-motion"** do sistema operacional, garantindo acessibilidade.
 
-## Learn More
+### 🎨 Design & UX
+- **Smooth Scroll:** Implementação de rolagem inercial via **Lenis**, proporcionando uma navegação mais premium.
+- **Animações Cinematográficas:** Uso de **GSAP** (GreenSock) para efeitos de parallax e timelines coordenadas na Hero Section.
+- **Tailwind CSS 4:** Estilização moderna e ultra-rápida utilizando a versão mais recente do framework.
 
-To learn more about Next.js, take a look at the following resources:
+### 🛠️ Arquitetura
+- **TypeScript:** Tipagem estrita para maior segurança e facilidade de refatoração.
+- **Componentização Atômica:** Separação clara de responsabilidades entre seções (`Hero`, `Features`, `Pricing`, `Navbar`).
+- **Acessibilidade (a11y):** Uso de HTML semântico e atributos ARIA para garantir que o site seja navegável por todos.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🛠️ Tecnologias Utilizadas
 
-## Deploy on Vercel
+- **Framework:** [Next.js 15](https://nextjs.org/)
+- **Biblioteca UI:** [React 19](https://react.dev/)
+- **Estilização:** [Tailwind CSS 4](https://tailwindcss.com/)
+- **Animações:** [GSAP](https://greensock.com/gsap/) & [@gsap/react](https://greensock.com/react/)
+- **Smooth Scroll:** [Lenis](https://lenis.darkroom.engineering/)
+- **Ícones:** [Lucide React](https://lucide.dev/)
+- **Gerenciador de Pacotes:** [pnpm](https://pnpm.io/)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📦 Como executar o projeto
+
+1. **Clone o repositório:**
+   ```bash
+   git clone https://github.com/ericNKS/life-fit.git
+   ```
+
+2. **Instale as dependências:**
+   ```bash
+   pnpm install
+   ```
+
+3. **Inicie o servidor de desenvolvimento:**
+   ```bash
+   pnpm dev
+   ```
+
+4. **Acesse no navegador:**
+   `http://localhost:3000`
+
+---
+
+## 👨‍💻 Autor
+
+Desenvolvido por **Éric Santos**. Se você é um recrutador e gostou do que viu, sinta-se à vontade para entrar em contato!
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eric-ssantos/)
